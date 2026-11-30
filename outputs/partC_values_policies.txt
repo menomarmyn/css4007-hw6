@@ -1,0 +1,102 @@
+===== Comparison with Part A paper work =====
+V1(1, 1): code=-1.0000 paper=-1  OK
+V1(1, 2): code=-1.0000 paper=-1  OK
+V1(1, 3): code=10.0000 paper=10  OK
+V1(2, 1): code=-1.0000 paper=-1  OK
+V1(2, 3): code=-1.0000 paper=-1  OK
+V1(3, 1): code=-1.0000 paper=-1  OK
+V1(3, 2): code=-1.0000 paper=-1  OK
+V1(3, 3): code=-1.0000 paper=-1  OK
+V1(3, 4): code=-1.0000 paper=-1  OK
+V2(1, 2): code=8.0000 paper=8.0  OK   Q from V1: up=-3.9000, right=8.0000, down=-3.9000, left=-1.9000
+V2(1, 3): code=10.0000 paper=10.0  OK   Q from V1: up=8.0000, right=10.0000, down=-1.9000, left=-3.9000
+V2(2, 3): code=5.2100 paper=5.21  OK   Q from V1: up=5.2100, right=-7.3900, down=-2.7100, left=-0.9100
+
+===== paper map =====
+.M.G
+.#IH
+S...
+
+V1:
+|  -1.000|  -1.000|  10.000|    G  0|
+|  -1.000|       #|  -1.000|    H  0|
+|  -1.000|  -1.000|  -1.000|  -1.000|
+
+V2:
+|  -1.900|   8.000|  10.000|    G  0|
+|  -1.900|       #|   5.210|    H  0|
+|  -1.900|  -1.900|  -1.900|  -1.900|
+
+converged after 12 iterations, final max |change| = 2.165e-07
+
+Final values V*:
+|   4.200|   8.000|  10.000|    G  0|
+|   2.780|       #|   5.824|    H  0|
+|   1.536|   2.818|   4.242|   2.818|
+
+Greedy policy (tie-break order: up, right, down, left):
+|.→ |M→ |.→ | G |
+|.↑ | # |I↑ | H |
+|S→ |.→ |.↑ |.← |
+Ties in final policy: none
+
+Q-values at every nonterminal state (final V):
+  (1, 1) .: up=2.7800, right=4.2000, down=1.5020, left=2.7800  -> ['right']
+  (1, 2) M: up=4.2000, right=8.0000, down=4.2000, left=2.7800  -> ['right']
+  (1, 3) .: up=8.0000, right=10.0000, down=4.2418, left=4.2000  -> ['right']
+  (2, 1) .: up=2.7800, right=1.5020, down=0.3822, left=1.5020  -> ['up']
+  (2, 3) I: up=5.8242, right=-6.9182, down=1.6782, left=4.4752  -> ['up']
+  (3, 1) S: up=1.5020, right=1.5358, down=0.3822, left=0.3822  -> ['right']
+  (3, 2) .: up=1.5358, right=2.8176, down=1.5358, left=0.3822  -> ['right']
+  (3, 3) .: up=4.2418, right=1.5358, down=2.8176, left=1.5358  -> ['up']
+  (3, 4) .: up=-10.0000, right=1.5358, down=1.5358, left=2.8176  -> ['left']
+
+===== extended map =====
+.M.G
+.#IH
+SD.W
+
+V1:
+|  -1.000|  -1.000|  10.000|    G  0|
+|  -1.000|       #|  -1.000|    H  0|
+|  -1.000|  -1.000|  -1.000|  -1.000|
+
+V2:
+|  -1.900|   8.000|  10.000|    G  0|
+|  -1.900|       #|   5.210|    H  0|
+|  -1.900|  -1.900|  -1.900|  -1.900|
+
+converged after 11 iterations, final max |change| = 2.406e-07
+
+Final values V*:
+|   4.200|   8.000|  10.000|    G  0|
+|   2.780|       #|   5.824|    H  0|
+|   1.502|   2.818|   4.242|   2.818|
+
+Greedy policy (tie-break order: up, right, down, left):
+|.→ |M→ |.→ | G |
+|.↑ | # |I↑ | H |
+|S↑ |D→ |.↑ |W← |
+Ties in final policy: none
+
+Q-values at every nonterminal state (final V):
+  (1, 1) .: up=2.7800, right=4.2000, down=1.5020, left=2.7800  -> ['right']
+  (1, 2) M: up=4.2000, right=8.0000, down=4.2000, left=2.7800  -> ['right']
+  (1, 3) .: up=8.0000, right=10.0000, down=4.2418, left=4.2000  -> ['right']
+  (2, 1) .: up=2.7800, right=1.5020, down=0.3518, left=1.5020  -> ['up']
+  (2, 3) I: up=5.8242, right=-6.9182, down=1.6782, left=4.4752  -> ['up']
+  (3, 1) S: up=1.5020, right=0.5358, down=0.3518, left=0.3518  -> ['up']
+  (3, 2) D: up=0.5358, right=2.8176, down=0.5358, left=0.3518  -> ['right']
+  (3, 3) .: up=4.2418, right=-2.4642, down=2.8176, left=0.5358  -> ['up']
+  (3, 4) W: up=-10.0000, right=-2.4642, down=-2.4642, left=2.8176  -> ['left']
+
+===== Extended minus paper (common nonterminal states) =====
+  (1, 1) .->.: V paper=4.2000 ext=4.2000 diff=+0.0000; action right -> right
+  (1, 2) M->M: V paper=8.0000 ext=8.0000 diff=+0.0000; action right -> right
+  (1, 3) .->.: V paper=10.0000 ext=10.0000 diff=+0.0000; action right -> right
+  (2, 1) .->.: V paper=2.7800 ext=2.7800 diff=+0.0000; action up -> up
+  (2, 3) I->I: V paper=5.8242 ext=5.8242 diff=-0.0000; action up -> up
+  (3, 1) S->S: V paper=1.5358 ext=1.5020 diff=-0.0338; action right -> up  CHANGED
+  (3, 2) .->D: V paper=2.8176 ext=2.8176 diff=-0.0000; action right -> right
+  (3, 3) .->.: V paper=4.2418 ext=4.2418 diff=-0.0000; action up -> up
+  (3, 4) .->W: V paper=2.8176 ext=2.8176 diff=-0.0000; action left -> left

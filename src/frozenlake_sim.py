@@ -50,12 +50,17 @@ FIXED_POLICY = {
 }
 
 
+def render_text(env):
+    """Text render with the ANSI highlight replaced by [ ] so traces read well on GitHub."""
+    return env.render().replace("\x1b[41m", "[").replace("\x1b[0m", "]")
+
+
 def run_episode(env, policy_name, episode_seed, rng, render=False):
     """Run one episode; return (steps, total_reward, outcome, trace_text)."""
     trace = io.StringIO()
     state, _ = env.reset(seed=episode_seed)
     if render:
-        trace.write(env.render())
+        trace.write(render_text(env))
     total, steps, outcome = 0.0, 0, "time_limit"
     while steps < MAX_STEPS:
         if policy_name == "random":
@@ -67,7 +72,7 @@ def run_episode(env, policy_name, episode_seed, rng, render=False):
         total += reward
         if render:
             trace.write(f"\nstep {steps}: action={ANAME[action]} -> state {state}, reward {reward}\n")
-            trace.write(env.render())
+            trace.write(render_text(env))
         if terminated:  # terminal outcome wins even on the 100th step
             outcome = "goal" if state == GOAL else "hole"
             break

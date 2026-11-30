@@ -1,0 +1,589 @@
+===== deterministic_fixed — success (episode seed 11000, outcome goal, 6 steps, reward 1.0) =====
+
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 1: action=Down -> state 4, reward 0
+  (Down)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 2: action=Down -> state 8, reward 0
+  (Down)
+SFFF
+FHFH
+[F]FFH
+HFFG
+
+step 3: action=Right -> state 9, reward 0
+  (Right)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 4: action=Down -> state 13, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 5: action=Right -> state 14, reward 0
+  (Right)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 6: action=Right -> state 15, reward 1
+  (Right)
+SFFF
+FHFH
+FFFH
+HFF[G]
+
+
+===== deterministic_random — failure (episode seed 11000, outcome hole, 5 steps, reward 0.0) =====
+
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 1: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 2: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 3: action=Up -> state 0, reward 0
+  (Up)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 4: action=Down -> state 4, reward 0
+  (Down)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 5: action=Right -> state 5, reward 0
+  (Right)
+SFFF
+F[H]FH
+FFFH
+HFFG
+
+
+===== deterministic_random — success (episode seed 22042, outcome goal, 11 steps, reward 1.0) =====
+
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 1: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 2: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 3: action=Down -> state 4, reward 0
+  (Down)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 4: action=Down -> state 8, reward 0
+  (Down)
+SFFF
+FHFH
+[F]FFH
+HFFG
+
+step 5: action=Left -> state 8, reward 0
+  (Left)
+SFFF
+FHFH
+[F]FFH
+HFFG
+
+step 6: action=Right -> state 9, reward 0
+  (Right)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 7: action=Right -> state 10, reward 0
+  (Right)
+SFFF
+FHFH
+FF[F]H
+HFFG
+
+step 8: action=Down -> state 14, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 9: action=Left -> state 13, reward 0
+  (Left)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 10: action=Right -> state 14, reward 0
+  (Right)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 11: action=Right -> state 15, reward 1
+  (Right)
+SFFF
+FHFH
+FFFH
+HFF[G]
+
+
+===== slippery_fixed — failure (episode seed 11000, outcome hole, 8 steps, reward 0.0) =====
+
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 1: action=Down -> state 1, reward 0
+  (Down)
+S[F]FF
+FHFH
+FFFH
+HFFG
+
+step 2: action=Left -> state 1, reward 0
+  (Left)
+S[F]FF
+FHFH
+FFFH
+HFFG
+
+step 3: action=Left -> state 1, reward 0
+  (Left)
+S[F]FF
+FHFH
+FFFH
+HFFG
+
+step 4: action=Left -> state 1, reward 0
+  (Left)
+S[F]FF
+FHFH
+FFFH
+HFFG
+
+step 5: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 6: action=Down -> state 4, reward 0
+  (Down)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 7: action=Down -> state 4, reward 0
+  (Down)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 8: action=Down -> state 5, reward 0
+  (Down)
+SFFF
+F[H]FH
+FFFH
+HFFG
+
+
+===== slippery_fixed — success (episode seed 11020, outcome goal, 14 steps, reward 1.0) =====
+
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 1: action=Down -> state 4, reward 0
+  (Down)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 2: action=Down -> state 4, reward 0
+  (Down)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 3: action=Down -> state 8, reward 0
+  (Down)
+SFFF
+FHFH
+[F]FFH
+HFFG
+
+step 4: action=Right -> state 9, reward 0
+  (Right)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 5: action=Down -> state 13, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 6: action=Right -> state 13, reward 0
+  (Right)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 7: action=Right -> state 9, reward 0
+  (Right)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 8: action=Down -> state 10, reward 0
+  (Down)
+SFFF
+FHFH
+FF[F]H
+HFFG
+
+step 9: action=Down -> state 9, reward 0
+  (Down)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 10: action=Down -> state 10, reward 0
+  (Down)
+SFFF
+FHFH
+FF[F]H
+HFFG
+
+step 11: action=Down -> state 14, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 12: action=Right -> state 10, reward 0
+  (Right)
+SFFF
+FHFH
+FF[F]H
+HFFG
+
+step 13: action=Down -> state 14, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 14: action=Right -> state 15, reward 1
+  (Right)
+SFFF
+FHFH
+FFFH
+HFF[G]
+
+
+===== slippery_random — failure (episode seed 11000, outcome hole, 11 steps, reward 0.0) =====
+
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 1: action=Left -> state 4, reward 0
+  (Left)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 2: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 3: action=Up -> state 1, reward 0
+  (Up)
+S[F]FF
+FHFH
+FFFH
+HFFG
+
+step 4: action=Down -> state 0, reward 0
+  (Down)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 5: action=Right -> state 1, reward 0
+  (Right)
+S[F]FF
+FHFH
+FFFH
+HFFG
+
+step 6: action=Right -> state 2, reward 0
+  (Right)
+SF[F]F
+FHFH
+FFFH
+HFFG
+
+step 7: action=Right -> state 6, reward 0
+  (Right)
+SFFF
+FH[F]H
+FFFH
+HFFG
+
+step 8: action=Left -> state 10, reward 0
+  (Left)
+SFFF
+FHFH
+FF[F]H
+HFFG
+
+step 9: action=Down -> state 9, reward 0
+  (Down)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 10: action=Left -> state 8, reward 0
+  (Left)
+SFFF
+FHFH
+[F]FFH
+HFFG
+
+step 11: action=Down -> state 12, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+[H]FFG
+
+
+===== slippery_random — success (episode seed 11015, outcome goal, 21 steps, reward 1.0) =====
+
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 1: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 2: action=Up -> state 0, reward 0
+  (Up)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 3: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 4: action=Left -> state 0, reward 0
+  (Left)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 5: action=Right -> state 0, reward 0
+  (Right)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 6: action=Up -> state 0, reward 0
+  (Up)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 7: action=Up -> state 0, reward 0
+  (Up)
+[S]FFF
+FHFH
+FFFH
+HFFG
+
+step 8: action=Right -> state 4, reward 0
+  (Right)
+SFFF
+[F]HFH
+FFFH
+HFFG
+
+step 9: action=Left -> state 8, reward 0
+  (Left)
+SFFF
+FHFH
+[F]FFH
+HFFG
+
+step 10: action=Down -> state 9, reward 0
+  (Down)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 11: action=Up -> state 8, reward 0
+  (Up)
+SFFF
+FHFH
+[F]FFH
+HFFG
+
+step 12: action=Right -> state 9, reward 0
+  (Right)
+SFFF
+FHFH
+F[F]FH
+HFFG
+
+step 13: action=Left -> state 13, reward 0
+  (Left)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 14: action=Right -> state 14, reward 0
+  (Right)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 15: action=Left -> state 13, reward 0
+  (Left)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 16: action=Right -> state 14, reward 0
+  (Right)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 17: action=Left -> state 14, reward 0
+  (Left)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 18: action=Down -> state 13, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 19: action=Down -> state 13, reward 0
+  (Down)
+SFFF
+FHFH
+FFFH
+H[F]FG
+
+step 20: action=Up -> state 14, reward 0
+  (Up)
+SFFF
+FHFH
+FFFH
+HF[F]G
+
+step 21: action=Right -> state 15, reward 1
+  (Right)
+SFFF
+FHFH
+FFFH
+HFF[G]
+
+
+===== deterministic_fixed — failure: NEVER OBSERVED in 150 episodes =====

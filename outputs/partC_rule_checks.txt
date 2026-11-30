@@ -1,0 +1,19 @@
+[PASS] (1,2) M moving down into wall (2,2) stays at (1,2)
+[PASS] (2,1) moving right into wall stays at (2,1)
+[PASS] (1,1) moving up off the map stays at (1,1)
+[PASS] (3,1) moving left off the map stays at (3,1)
+[PASS] blocked move on mud still pays mud reward -3
+[PASS] wall (2,2) is not a state
+[PASS] ice (2,3) action up: probabilities sum to 1 (1.000000) -> [(0.8, (1, 3), -1), (0.1, (2, 3), -1), (0.1, (2, 4), -10)]
+[PASS] ice (2,3) action right: probabilities sum to 1 (1.000000) -> [(0.8, (2, 4), -10), (0.1, (1, 3), -1), (0.1, (3, 3), -1)]
+[PASS] ice (2,3) action down: probabilities sum to 1 (1.000000) -> [(0.8, (3, 3), -1), (0.1, (2, 3), -1), (0.1, (2, 4), -10)]
+[PASS] ice (2,3) action left: probabilities sum to 1 (1.000000) -> [(0.8, (2, 3), -1), (0.1, (1, 3), -1), (0.1, (3, 3), -1)]
+[PASS] ice up: 0.8 to (1,3), 0.1 blocked->stay (2,3), 0.1 to hole (2,4)
+[PASS] all non-ice moves (incl. sand D and water W) are deterministic
+[PASS] mud reward -3: entering (1,2) from (1,1)
+[PASS] sand reward -2: entering (3,2) from S on extended map
+[PASS] water reward -5: entering (3,4) from (3,3) on extended map
+[PASS] goal +10 with no extra floor cost
+[PASS] hole -10
+[PASS] goal and hole have no transitions/rewards after termination
+[PASS] V(G) = V(H) = 0 after value iteration
